@@ -1,0 +1,19 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" fill="#0E0E14"/>
+  <rect x="24" y="24" width="752" height="952" stroke="rgba(237,232,223,0.12)" stroke-width="2"/>
+  <circle cx="400" cy="360" r="150" fill="url(#paint0_radial)"/>
+  <path d="M250 860C260 695 320 610 400 610C480 610 540 695 550 860" fill="url(#paint1_linear)"/>
+  <circle cx="400" cy="350" r="58" fill="#EDE8DF" fill-opacity="0.9"/>
+  <path d="M342 350C342 317.967 367.967 292 400 292V292C432.033 292 458 317.967 458 350V412H342V350Z" fill="#FF4D1C" fill-opacity="0.22"/>
+  <text x="400" y="950" fill="#EDE8DF" fill-opacity="0.8" font-family="serif" font-size="48" text-anchor="middle" letter-spacing="8">MADELYNE</text>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 350) rotate(90) scale(180)">
+      <stop stop-color="#FF4D1C" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF4D1C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear" x1="400" y1="610" x2="400" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C9922A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#EDE8DF" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+</svg>
