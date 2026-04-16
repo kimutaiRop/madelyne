@@ -5,7 +5,7 @@ const companies = [
   {
     name: "Designekta Studios",
     role: "Digital Marketer",
-    industry: "Web Development & Digital Solutions",
+    industry: "Digital Marketing & Digital Solutions",
   },
   {
     name: "Nuhi Great Travels Ltd",
